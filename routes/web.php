@@ -1,0 +1,6 @@
+    <?php
+    use App\Http\Controllers\MessageController;
+    use Illuminate\Support\Facades\Route;
+
+    Route::get('/', [MessageController::class, 'index']);
+    Route::post('/message', [MessageController::class, 'store'])->name('messages.store');
